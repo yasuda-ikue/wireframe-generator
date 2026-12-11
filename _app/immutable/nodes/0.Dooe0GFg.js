@@ -1,0 +1,1 @@
+import{A as e,K as t,T as n,j as r}from"../chunks/okl_c0km.js";var i=Object.defineProperty,a=((e,t)=>{let n={};for(var r in e)i(n,r,{get:e[r],enumerable:!0});return t||i(n,Symbol.toStringTag,{value:`Module`}),n})({prerender:()=>!0,trailingSlash:()=>o}),o=`always`;function s(i,a){var o=r(),s=t(o);n(s,()=>a.children),e(i,o)}export{s as component,a as universal};
